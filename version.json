@@ -1,7 +1,6 @@
 {
-  "version": "1.0.15",
+  "version": "1.0.16",
   "url": "https://smart-folder.de",
-  "download": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.0.15/SmartFolder-Setup-1.0.15.exe",
-  "download_mac": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.0.15/SmartFolder-1.0.15.dmg",
-  "notes": "Kartenzahlungen nicht mehr in Kasse, Rechnung teils bar/teils Karte, Mails im Postfach markieren, bessere Erkennung von Empfänger und Steuer"
+  "download": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.0.16/SmartFolder-Setup-1.0.16.exe",
+  "notes": "Sammelblatt bar+EC, Kartenbelege, eigene Ordner (z. B. Shopify), Änderungsverlauf"
 }
