@@ -1,7 +1,7 @@
 {
-  "version": "1.0.19",
+  "version": "1.0.24",
   "url": "https://smart-folder.de",
-  "download": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.0.19/SmartFolder-Setup-1.0.19.exe",
-  "download_mac": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.0.19/SmartFolder-1.0.19.dmg",
-  "notes": "Archiv/DATEV getrennt, Kassenabschluss-Nr., Dateinamen, Zu prüfen ohne Nummer"
+  "download": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.0.24/SmartFolder-Setup-1.0.24.exe",
+  "download_mac": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.0.24/SmartFolder-1.0.24.dmg",
+  "notes": "Markierter Kontoauszug (Test)"
 }
