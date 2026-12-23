@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "url": "https://smart-folder.de",
-  "download": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.1.0/SmartFolder-Setup-1.1.0.exe",
-  "download_mac": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.1.0/SmartFolder-1.1.0.dmg",
-  "sha256": "76e3bac6f875f676f7f74be913d5792bc403a964a20c5ecacd5703a18df9235d",
-  "notes": "Version 1.1.0: Fehlerbehebungen und Windows-Verbesserungen",
-  "signature": "XklN0QXGdBC42uEGyJF5Dtnnl9hWQeBs87zVnYwQ0ufnaHpHLRFUw2q2hEeSBDEAi8xkSSUiBEQ95mxuEtyMWwvgBvCRv45cVuc2N2ZQJNW3pCLDsww9rDQ2OYoEyQcOo-YG51oEqd9KnwvwavyDd6a6JZWH17d9LtP706Voa_zFhLRpLCCR1FPKehE0_GJhjzypq_xPrAvmLiwvZeUAxh8IdfODE0sa8YpfAuvqzdDaeUsnx8SP_7gtng_s3s8ZgLZPthAhlY_854qpkxo1dyZn1JbhnDfR-Xy7S5mYTEXd_kPCOqUSsI9iEgP1_zJbh05Nt5mfL_Skp89xcV1QF10diRadn2BUR8Yz3hUDEA3oDt3Od84TUPN_BaynOGfBWbzw8N8lEpVSP_y_1Rc93XRlBi28QtRpAtz5Sl2itMAIqW8iiemC9hNnhlYwRedFOPqJE1KtjcTpUcpVh9Mqu4pa79va3yF5WHuanwhCk8LJnQYzEq5E9YVcYUBZK-l7"
+  "download": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.1.1/SmartFolder-Setup-1.1.1.exe",
+  "download_mac": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.1.1/SmartFolder-1.1.1.dmg",
+  "sha256": "c61e82d934ba35c85ac13a3aa00cd7b527ba505990b46d6cc3758ee1d0a0d97b",
+  "notes": "Zuverlässigere Erkennung: Abrechnungen von Zahlungsanbietern, Doppel beim Mail-Abruf, Rechnung an die falsche eigene Firma und Rechnungen nur als Link werden nie mehr still übernommen. Bessere Bon-Scans, Jahreswechsel 2027 abgesichert.",
+  "signature": "j3bXir0PM3qEQJHnxbtQUueVcs5A0DQ_0WBIROpPtCuiM2ZuNbohzfh_0kUkRfZLN7Vl--Kzo1jWYtk6x8yAtroJ_KWojUe4Q0U1CBPB7GFCLJwU3rxfqkvl-1vSyYr6CXwefVDDTgUhh_cZPSffk5Awl2HEF8gDu8MnjlnEbM73ejvWD1urWc6cmgnq71QV5Kdg2Fwq-1Uy3mJZqIQWyJCXwGWYQD1Bl1icX099r_CSrLmrWQ40I0mvj1mxodsk_BgjwGWwe-695TpnxK9RCAtbD8hBbcmXX6bL6esAZxGcTzxEgf0Pzob_Po8Uz9ZTfIUIXKP7plQ9TiG4OwsEInoMAz2onL5AijHKT5Ybc1BTJgOIFeJ0Q-QPZLemgBPQNsDPNRcxdhNo0eCEz-8SYZDwcia3K0wiOXjXH5XYV1uJStpoWb2MleF4JvsXHh3kxpqdJOuQUSNeG6Ijg7vW57uIinmnqBlTNoxOIR-Geh8zesUI4EHNXZN2HlbfNvGG"
 }
