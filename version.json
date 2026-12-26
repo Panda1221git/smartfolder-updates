@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "url": "https://smart-folder.de",
-  "download": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.1.1/SmartFolder-Setup-1.1.1.exe",
-  "download_mac": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.1.1/SmartFolder-1.1.1.dmg",
-  "sha256": "c61e82d934ba35c85ac13a3aa00cd7b527ba505990b46d6cc3758ee1d0a0d97b",
-  "notes": "Zuverlässigere Erkennung: Abrechnungen von Zahlungsanbietern, Doppel beim Mail-Abruf, Rechnung an die falsche eigene Firma und Rechnungen nur als Link werden nie mehr still übernommen. Bessere Bon-Scans, Jahreswechsel 2027 abgesichert.",
-  "signature": "j3bXir0PM3qEQJHnxbtQUueVcs5A0DQ_0WBIROpPtCuiM2ZuNbohzfh_0kUkRfZLN7Vl--Kzo1jWYtk6x8yAtroJ_KWojUe4Q0U1CBPB7GFCLJwU3rxfqkvl-1vSyYr6CXwefVDDTgUhh_cZPSffk5Awl2HEF8gDu8MnjlnEbM73ejvWD1urWc6cmgnq71QV5Kdg2Fwq-1Uy3mJZqIQWyJCXwGWYQD1Bl1icX099r_CSrLmrWQ40I0mvj1mxodsk_BgjwGWwe-695TpnxK9RCAtbD8hBbcmXX6bL6esAZxGcTzxEgf0Pzob_Po8Uz9ZTfIUIXKP7plQ9TiG4OwsEInoMAz2onL5AijHKT5Ybc1BTJgOIFeJ0Q-QPZLemgBPQNsDPNRcxdhNo0eCEz-8SYZDwcia3K0wiOXjXH5XYV1uJStpoWb2MleF4JvsXHh3kxpqdJOuQUSNeG6Ijg7vW57uIinmnqBlTNoxOIR-Geh8zesUI4EHNXZN2HlbfNvGG"
+  "download": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.1.2/SmartFolder-Setup-1.1.2.exe",
+  "download_mac": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.1.2/SmartFolder-1.1.2.dmg",
+  "sha256": "c02d474898bc85af947112cf9630d6cc0169271ba93663b92aedd81242bcbccc",
+  "notes": "• Scans und Kassenbons werden unter Windows deutlich besser gelesen, auch blasse, schattige und kopfstehende.\n• Belege sind besser geschützt, wenn die Festplatte voll ist, die Verbindung abreißt oder der PC abstürzt.\n• PDFs in ZIP-Anhängen werden jetzt aus der Mail übernommen.\n• Besserer Schutz davor, dass ein Beleg doppelt an den Steuerberater geht.\n• Bei fremder Währung, Gutschriften und PayPal-Auszügen fragt SmartFolder im Zweifel nach.\n• Eine geänderte Bankverbindung auf einer Rechnung fällt eher auf.",
+  "signature": "D0MXyTZP8-t-iVPmTDU2NbMGaCVJkadIATG_irKjMR7bYbjml6Xi1RP0aPFOb27jCSEmI2iwPEitMAJK__S36Q75RMZhviSLtr8CKI1ojeSQxLn8ddtue9bWtFhjLPTKLaSOKYNWOKXcdwWM29OH5SNnJNBUSO9mRigq1MKJK-cBfaD_-yR-1N0z3eOo2fx2bw4tc8htxqdH0W3bgTo23Sb0Pd3QpnS1FwZtuOaydfmfP6cI7DzNjqm58mGSIl03RRQynqJ1DEqdj_tfFoWj8rjczpTSFhUdF3eBGCyixAk6drnnZ2e5LdgjfK38RJSg8Io31XGXBOafpNB8QdYaaK7C5EttFBps-0R6rOdgKVDaONNAkopRNR_19haJR5ZRBxyt6P2PZaV0y2sVSnr6ihLzNUFLcfq0R0pFI5ccvb56lnsoxg0vxEkMdnfaIsChPFMDRZ2VDASA5l-i7tzIZAWYFIGfJ-ukaSui38Cma5kdJPObul8hY8xcV1fZM2PQ"
 }
