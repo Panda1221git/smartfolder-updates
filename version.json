@@ -1,9 +1,9 @@
 {
-  "version": "1.1.3",
+  "version": "1.1.4",
   "url": "https://smart-folder.de",
-  "download": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.1.3/SmartFolder-Setup-1.1.3.exe",
-  "download_mac": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.1.3/SmartFolder-1.1.3.dmg",
-  "sha256": "7f365fbd81400041facbf821207a3d294efc50bc3031c43e55095db0f957e1b3",
-  "notes": "• SmartFolder bleibt auch bei vielen Belegen flüssig: Sicherung und Prüfungen laufen im Hintergrund.\n• Archivdatei verändert oder verschwunden? SmartFolder zeigt, welcher Beleg es ist, und du kannst ihn wiederherstellen oder „War Absicht“ wählen.\n• Hinweise in der Übersicht kannst du mit „×“ ausblenden. Kommt etwas Neues dazu, sind sie wieder da.\n• Du kannst weiterarbeiten und Belege löschen, während die Sicherung läuft.\n• Beim Beenden siehst du, ob noch eine Sicherung läuft. Danach schließt sich SmartFolder von selbst.",
-  "signature": "u8OUchTitcy1eIpUgGlh5vIr5NEDNK5w0WHFiRaHVrbEsBBVXHy_rehFLOqPpS9xdo8WPo2hhv1uiaO6f8_p1OqiMse5Hx1uh4DGQAbc9S9_BTV1VdMNC1l49_g8FpiSCWvmajnzv0o6wzDK3qqjairHSI9JqW9qlxgHeeeY5HMzcOitW5ivwFHCc8GKTexDwDtxDyj7P3fwuSDtfiV_30gVZSzcTqm0A6CwFyJUoiRyv2xr_l1JYyJ1zxWvqwKR_Bcp2pF-2zz7PwmkOWAn0_p09CJXN7HpCaCJ4BMgpJVLvp_6wi98DBv3BKRS-NuzsVY8vFfRqOWb19C64w0fcW7ps4PLmaDBFXXcRkT6O5fCBSElOCAb_5alUBFpl6uN60OkIqkG_0oBRVL8JhXDrFlYA0QfXWDfsNLh5-qyicIdKUhgElY2Sz8DXkArPil8bwa9UmLa6NvvcR-pNDABhp-XpX3QSnv2cmaSFGwxqdnxkor50MMGDFCLgK8Fk_cY"
+  "download": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.1.4/SmartFolder-Setup-1.1.4.exe",
+  "download_mac": "https://github.com/Panda1221git/smartfolder-updates/releases/download/v1.1.4/SmartFolder-1.1.4.dmg",
+  "sha256": "4d0222e9f3e2b25a106c296d99dbbbab34b47fbc9bf0c994d02222d53582db30",
+  "notes": "• Jede Firma hat jetzt ihre eigenen Rechnungsnummern. Eine neue Firma beginnt bei 1. Ist etwas unklar, fragt SmartFolder vorher nach.\n• Mahnungen, Angebote und Bestellbestätigungen werden besser erkannt und viel seltener mit Rechnungen verwechselt. Im Zweifel fragt SmartFolder nach.\n• Möglicher doppelter Beleg? Das ist jetzt eine eigene Frage. Vorher geht nichts an den Steuerberater.\n• Unter „Zu prüfen“ stehen gleiche Fragen zusammen, mit Vorschlägen zum Anklicken und „Zurück“.\n• In einem abgeschlossenen Jahr lassen sich keine Rechnungen mehr schreiben.\n• SmartFolder ist besser gegen beschädigte und sehr große Dateien geschützt.",
+  "signature": "x68CDwYEI8OBDdgK9Y1gXUwNzHZHLfv5VrFafd0vi2LB73_H8D9LtcfpIEs49flLCdpZey6igi_ILa0sWtggy-W59h1xwnoN4-a73DD7tqhC6NeSN-Kx3pCczRni3wAWqELxu3KHybPFJxPucDPLE9QaZ0uhgF_VsaiXzKR6QFzleoqdZY9KTWw_cdYbS5V_P4sFHGVWvvh-jYtDPq5L6oTyP0gpJSCsngh230mrzelohrnmuZK_5SIQ5ir8qWC_Ood1BJqyXg7i0T1wrTZ-0oHPs92qM4KqPihdF5ZubxrDXxpdiuK8vcmvesPMXmWeUVYyEUknHtCRYjYbAgarBMp0GUWuLYMbA-isUNKCgsLXwAOhv83uP9JaUr8U1RqJZmlRdxVTu3gjcSBleLdsWYgUVHtPsjPiphWGmfw_C3tdOaVzmb5JA0Ry3OR9bke2uuyXZKnJzoo-9SsqRDdzeh5XLJiHXNAHyrDwyMuNVClpeKHQM7ymAYLt2ped0ANf"
 }
